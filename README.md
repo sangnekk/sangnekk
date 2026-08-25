@@ -1,61 +1,62 @@
-<h1 align="center">Quang Sáng</h1>
-
-<p align="center">
-  Full-stack developer building hosting platforms, commerce systems, and Discord automation.<br />
-  TypeScript, Next.js, Node.js, Go, PostgreSQL, and cloud infrastructure.
-</p>
-
 <div align="center">
-    <a href="https://sang0023.io.vn"><img src="https://img.shields.io/badge/Website-sang0023.io.vn-0891b2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-    <a href="https://github.com/sangnekk?tab=followers"><img src="https://img.shields.io/github/followers/sangnekk?style=flat-square&logo=github&label=Followers&color=24292f" alt="GitHub followers" /></a>
-    <img src="https://komarev.com/ghpvc/?username=sangnekk&style=flat-square&color=0891b2&label=Profile+views" alt="Profile views" />
+
+# Quang Sáng
+
+**I build the systems behind Vibe.**
+
+Hosting infrastructure, Discord automation, and digital commerce<br />
+built from Vietnam for communities that stay online.
+
+[![Portfolio](https://img.shields.io/badge/sang0023.io.vn-111827?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://sang0023.io.vn)
+[![Follow](https://img.shields.io/github/followers/sangnekk?style=for-the-badge&logo=github&label=Follow&color=111827)](https://github.com/sangnekk?tab=followers)
+
 </div>
 
-## Products
+## The Vibe ecosystem
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="54%" valign="top">
+      <a href="https://vibehost.vn"><img src="https://vibehost.vn/opengraph-image?cd1a8ce9f36f1128" width="100%" alt="VibeHost hosting platform" /></a>
+    </td>
+    <td width="46%" valign="top">
       <h3><a href="https://vibehost.vn">VibeHost</a></h3>
-      <p>Cloud hosting platform for deploying and managing applications, servers, domains, and infrastructure.</p>
-      <a href="https://vibehost.vn"><img src="https://img.shields.io/badge/Visit-vibehost.vn-0891b2?style=flat-square" alt="Visit VibeHost" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://bot.vibehost.vn">VibeHost Bot</a></h3>
-      <p>Discord automation for hosting operations, account workflows, voice services, and customer support.</p>
-      <a href="https://bot.vibehost.vn"><img src="https://img.shields.io/badge/Visit-bot.vibehost.vn-5865f2?style=flat-square&logo=discord&logoColor=white" alt="Visit VibeHost Bot" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://vibestore.vn">Vibestore</a></h3>
-      <p>Commerce and community platform with payments, ticketing, digital fulfillment, and member tools.</p>
-      <a href="https://vibestore.vn"><img src="https://img.shields.io/badge/Visit-vibestore.vn-16a34a?style=flat-square" alt="Visit Vibestore" /></a>
+      <p>Hosting bot Discord 24/7 with a visual panel, infrastructure controls, DDoS protection, domains, and automated operations.</p>
+      <p><strong>Next.js · Node.js · PostgreSQL · Redis · Docker · Cloudflare</strong></p>
+      <a href="https://vibehost.vn"><img src="https://img.shields.io/badge/OPEN_VIBEHOST-0891b2?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Open VibeHost" /></a>
     </td>
   </tr>
 </table>
-
-## Stack
 
 <table>
   <tr>
-    <td><strong>Product</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,go&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Go" /></td>
-  </tr>
-  <tr>
-    <td><strong>Systems</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,linux,nginx,githubactions&perline=7" alt="PostgreSQL, Redis, Docker, Cloudflare, Linux, Nginx, GitHub Actions" /></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://bot.vibehost.vn">VibeHost Bot</a></h3>
+      <p>Discord automation for hosting accounts, deployments, voice services, support, and customer workflows.</p>
+      <a href="https://bot.vibehost.vn"><img src="https://img.shields.io/badge/OPEN_BOT-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Open VibeHost Bot" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://vibestore.vn">Vibestore</a></h3>
+      <p>Digital commerce with wallet payments, instant fulfillment, ticketing, transcripts, and community tools.</p>
+      <a href="https://vibestore.vn"><img src="https://img.shields.io/badge/OPEN_VIBESTORE-16a34a?style=for-the-badge&logo=shopify&logoColor=white" alt="Open Vibestore" /></a>
+    </td>
   </tr>
 </table>
 
-## Activity
+## Built with
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" width="100%" alt="Quang Sáng's GitHub activity" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,go,postgres,redis,docker,cloudflare,linux,nginx,githubactions&perline=14" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Node.js, Go, PostgreSQL, Redis, Docker, Cloudflare, Linux, Nginx, GitHub Actions" />
 </div>
 
+## Shipping
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" width="100%" alt="Quang Sáng's GitHub activity" />
+</picture>
+
 <div align="center">
-  <sub>Build useful things. Keep them simple. Make them last.</sub>
+  <sub>Own the product. Operate the infrastructure. Keep shipping.</sub>
 </div>
