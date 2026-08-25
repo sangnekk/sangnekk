@@ -38,9 +38,9 @@ An open-source, no-code Discord bot builder based on [Kite](https://github.com/s
       <a href="https://bot.vibehost.vn"><img src="./assets/vibebot-flow.png" width="100%" alt="Visual flow for a Discord ban command" /></a>
     </td>
     <td width="52%" valign="top">
-      <h3><a href="https://vibestore.vn">Vibestore</a></h3>
-      <p>Digital commerce for games, streaming, Discord products, and prepaid cards. Wallet payments, instant fulfillment, order history, warranties, ticketing, Telegram-backed transcripts, and community tooling live in one account.</p>
-      <a href="https://vibestore.vn"><img src="https://img.shields.io/badge/OPEN_VIBESTORE-16a34a?style=for-the-badge&logo=shopify&logoColor=white" alt="Open Vibestore" /></a>
+      <h3><a href="https://bot.vibehost.vn">Create bots without code</a></h3>
+      <p>Turn connected blocks into Discord slash commands, buttons, events, and automated responses. Build visually, run online 24/7, and share the workspace with your team.</p>
+      <a href="https://bot.vibehost.vn"><img src="https://img.shields.io/badge/CREATE_A_BOT-f97316?style=for-the-badge&logo=discord&logoColor=white" alt="Create a Discord bot without code" /></a>
     </td>
   </tr>
 </table>
