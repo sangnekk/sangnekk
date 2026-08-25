@@ -14,30 +14,32 @@ built from Vietnam for communities that stay online.
 
 ## The Vibe ecosystem
 
-<table>
-  <tr>
-    <td width="54%" valign="top">
-      <a href="https://vibehost.vn"><img src="https://vibehost.vn/opengraph-image?cd1a8ce9f36f1128" width="100%" alt="VibeHost hosting platform" /></a>
-    </td>
-    <td width="46%" valign="top">
-      <h3><a href="https://vibehost.vn">VibeHost</a></h3>
-      <p>Hosting bot Discord 24/7 with a visual panel, infrastructure controls, DDoS protection, domains, and automated operations.</p>
-      <p><strong>Next.js · Node.js · PostgreSQL · Redis · Docker · Cloudflare</strong></p>
-      <a href="https://vibehost.vn"><img src="https://img.shields.io/badge/OPEN_VIBEHOST-0891b2?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Open VibeHost" /></a>
-    </td>
-  </tr>
-</table>
+### VibeHost
+
+<a href="https://vibehost.vn"><img src="./assets/vibehost.png" width="100%" alt="VibeHost hosting dashboard with realtime resource monitoring" /></a>
+
+Discord bot hosting with drag-and-drop uploads, realtime CPU/RAM/console monitoring, DDoS protection, custom domains, automated recovery, voice hosting, Quest automation, and presence controls.
+
+[![Open VibeHost](https://img.shields.io/badge/OPEN_VIBEHOST-0891b2?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vibehost.vn)
+[![System status](https://img.shields.io/badge/SYSTEM_STATUS-111827?style=for-the-badge&logo=statuspage&logoColor=white)](https://status.vibehost.vn)
+
+### Vibe Bot
+
+<a href="https://bot.vibehost.vn"><img src="./assets/vibebot.png" width="100%" alt="Vibe Bot no-code visual Discord bot builder" /></a>
+
+An open-source, no-code Discord bot builder based on [Kite](https://github.com/sangnekk/Kite). Build slash commands, buttons, event listeners, variables, and response flows by connecting blocks on a visual canvas. Run it on VibeHost or self-host the Go service with PostgreSQL and S3-compatible storage.
+
+[![Open builder](https://img.shields.io/badge/OPEN_BUILDER-f97316?style=for-the-badge&logo=discord&logoColor=white)](https://bot.vibehost.vn)
+[![Source](https://img.shields.io/badge/SOURCE_CODE-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sangnekk/Kite)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://bot.vibehost.vn">VibeHost Bot</a></h3>
-      <p>Discord automation for hosting accounts, deployments, voice services, support, and customer workflows.</p>
-      <a href="https://bot.vibehost.vn"><img src="https://img.shields.io/badge/OPEN_BOT-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Open VibeHost Bot" /></a>
+    <td width="48%" valign="top">
+      <a href="https://bot.vibehost.vn"><img src="./assets/vibebot-flow.png" width="100%" alt="Visual flow for a Discord ban command" /></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="52%" valign="top">
       <h3><a href="https://vibestore.vn">Vibestore</a></h3>
-      <p>Digital commerce with wallet payments, instant fulfillment, ticketing, transcripts, and community tools.</p>
+      <p>Digital commerce for games, streaming, Discord products, and prepaid cards. Wallet payments, instant fulfillment, order history, warranties, ticketing, Telegram-backed transcripts, and community tooling live in one account.</p>
       <a href="https://vibestore.vn"><img src="https://img.shields.io/badge/OPEN_VIBESTORE-16a34a?style=for-the-badge&logo=shopify&logoColor=white" alt="Open Vibestore" /></a>
     </td>
   </tr>
