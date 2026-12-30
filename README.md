@@ -1,64 +1,63 @@
-<div align="center">
+<p>
+  <a href="https://sang0023.io.vn">
+    <img src="./assets/profile.svg" width="100%" alt="Quang Sáng (@sangnekk) · Vietnam" />
+  </a>
+</p>
 
-# Quang Sáng
+**I build the systems behind Vibe.** I work on Discord automation, bot hosting, and digital commerce.
 
-**I build the systems behind Vibe.**
+[Portfolio](https://sang0023.io.vn) &nbsp;·&nbsp; [Followers](https://github.com/sangnekk?tab=followers)
 
-Hosting infrastructure, Discord automation, and digital commerce<br />
-built from Vietnam for communities that stay online.
+## <picture><img src="./assets/host.svg" width="22" align="absmiddle" alt="" /></picture> VibeHost
 
-[![Portfolio](https://img.shields.io/badge/sang0023.io.vn-111827?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://sang0023.io.vn)
-[![Follow](https://img.shields.io/github/followers/sangnekk?style=for-the-badge&logo=github&label=Follow&color=111827)](https://github.com/sangnekk?tab=followers)
+Drop a ZIP file into the dashboard to deploy your Discord bot. Track CPU and memory usage alongside live logs. If your bot crashes or stops responding, VibeHost restarts it.
 
-</div>
+[**Open VibeHost**](https://vibehost.vn) &nbsp;·&nbsp; [Docs](https://vibehost.vn/docs) &nbsp;·&nbsp; [Status](https://vibehost.vn/status)
 
-## The Vibe ecosystem
+<p>
+  <a href="https://vibehost.vn">
+    <img src="./assets/vibehost.png" width="100%" alt="VibeHost dashboard showing a running Discord bot, resource usage, uptime, and console output" />
+  </a>
+</p>
 
-### VibeHost
+<details>
+  <summary>More hosting features</summary>
 
-<a href="https://vibehost.vn"><img src="./assets/vibehost.png" width="100%" alt="VibeHost hosting dashboard with realtime resource monitoring" /></a>
+VibeHost supports custom domains and DDoS protection. You can also host voice connections, automate Quests, and manage Discord presence.
 
-Discord bot hosting with drag-and-drop uploads, realtime CPU/RAM/console monitoring, DDoS protection, custom domains, automated recovery, voice hosting, Quest automation, and presence controls.
+</details>
 
-[![Open VibeHost](https://img.shields.io/badge/OPEN_VIBEHOST-0891b2?style=for-the-badge&logo=cloudflare&logoColor=white)](https://vibehost.vn)
-[![System status](https://img.shields.io/badge/SYSTEM_STATUS-111827?style=for-the-badge&logo=statuspage&logoColor=white)](https://status.vibehost.vn)
+## <picture><img src="./assets/bot.svg" width="22" align="absmiddle" alt="" /></picture> Vibe Bot
 
-### Vibe Bot
+Vibe Bot is an open-source Discord bot builder based on Kite. Connect blocks on a shared canvas to create slash commands, buttons, and event handlers without writing code. Run your bot on VibeHost or self-host the Go service with PostgreSQL and S3-compatible storage.
 
-<a href="https://bot.vibehost.vn"><img src="./assets/vibebot.png" width="100%" alt="Vibe Bot no-code visual Discord bot builder" /></a>
+[**Source code**](https://github.com/sangnekk/Kite) &nbsp;·&nbsp; [Self-hosting guide](https://github.com/sangnekk/Kite#tự-host)
 
-An open-source, no-code Discord bot builder based on [Kite](https://github.com/sangnekk/Kite). Build slash commands, buttons, event listeners, variables, and response flows by connecting blocks on a visual canvas. Run it on VibeHost or self-host the Go service with PostgreSQL and S3-compatible storage.
+<p>
+  <a href="https://github.com/sangnekk/Kite">
+    <img src="./assets/vibebot.png" width="100%" alt="Vibe Bot visual editor with connected blocks for a Discord moderation command" />
+  </a>
+</p>
 
-[![Open builder](https://img.shields.io/badge/OPEN_BUILDER-f97316?style=for-the-badge&logo=discord&logoColor=white)](https://bot.vibehost.vn)
-[![Source](https://img.shields.io/badge/SOURCE_CODE-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sangnekk/Kite)
+<details>
+  <summary>See how the <code>/ban</code> command works</summary>
 
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <a href="https://bot.vibehost.vn"><img src="./assets/vibebot-flow.png" width="100%" alt="Visual flow for a Discord ban command" /></a>
-    </td>
-    <td width="52%" valign="top">
-      <h3><a href="https://bot.vibehost.vn">Create bots without code</a></h3>
-      <p>Turn connected blocks into Discord slash commands, buttons, events, and automated responses. Build visually, run online 24/7, and share the workspace with your team.</p>
-      <a href="https://bot.vibehost.vn"><img src="https://img.shields.io/badge/CREATE_A_BOT-f97316?style=for-the-badge&logo=discord&logoColor=white" alt="Create a Discord bot without code" /></a>
-    </td>
-  </tr>
-</table>
+The command takes two inputs, `user` and `reason`. The next block bans the member, then the bot replies to the moderator.
 
-## Built with
+<img src="./assets/vibebot-flow.png" width="100%" alt="The user and reason inputs feed into /ban, followed by Ban member and Create response message" />
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,go,postgres,redis,docker,cloudflare,linux,nginx,githubactions&perline=14" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Node.js, Go, PostgreSQL, Redis, Docker, Cloudflare, Linux, Nginx, GitHub Actions" />
-</div>
+</details>
 
-## Shipping
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,go" width="320" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Node.js, Go" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,linux,nginx,githubactions" width="320" alt="PostgreSQL, Redis, Docker, Cloudflare, Linux, Nginx, GitHub Actions" />
+</p>
+
+## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&theme=github_dark" width="100%" alt="Quang Sáng's GitHub activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sangnekk&amp;theme=github" width="100%" alt="Quang Sáng’s contributions on GitHub over the last year" />
 </picture>
-
-<div align="center">
-  <sub>Own the product. Operate the infrastructure. Keep shipping.</sub>
-</div>
