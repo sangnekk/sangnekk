@@ -1,36 +1,40 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sunrise-dark.svg" />
-    <img src="./assets/sunrise.svg" width="100%" alt="Quang Sáng" />
+    <img src="./assets/sunrise.svg" width="100%" alt="Quang Sáng — Full-stack Developer" />
   </picture>
 </p>
 
-**Full-stack Developer** · Vietnam&nbsp;·&nbsp;[Portfolio](https://sang0023.io.vn)
+I’m based in **Vietnam**. I build tools that help Discord communities run bots, moderate servers, and sell digital products.
 
-I build tools that help Discord communities host bots, moderate servers, and sell digital products.
+<p>
+  <a href="https://sang0023.io.vn"><img src="./assets/work.svg" width="119" alt="Portfolio" /></a>&nbsp;
+  <a href="https://github.com/sangnekk/sangnekk/raw/main/assets/quang-sang-cv.pdf"><img src="./assets/cv.svg" width="157" alt="Download CV (PDF)" /></a>
+</p>
 
-## Project experience
+## Selected projects
 
-### <picture><img src="./assets/hosting.svg" width="20" align="absmiddle" alt="" /></picture> [VibeHost](https://vibehost.vn) · Bot hosting
+### [![VibeHost — Discord bot hosting](./assets/project-host.svg)](https://vibehost.vn)
 
-- Built a [dashboard](./assets/vibehost.png) for ZIP deployments, live logs, and real-time CPU and memory monitoring.
+- Built a [dashboard](./assets/vibehost.png) for deploying bots from ZIP files, streaming logs, and tracking CPU and memory usage in real time.
 - Added automatic recovery for bots that crash or stop responding.
 
-### <picture><img src="./assets/workflow.svg" width="20" align="absmiddle" alt="" /></picture> [Vibe Bot](https://github.com/sangnekk/Kite) · No-code editor
+### [![Vibe Bot — No-code bot editor](./assets/project-bot.svg)](https://github.com/sangnekk/Kite)
 
 - Translated Kite’s [visual editor](./assets/vibebot.png) into Vietnamese so users can build Discord commands in their own language.
-- Wrote a [Go plugin](https://github.com/sangnekk/Kite/commit/d0d3d39ce3396852a1dd73f5194fea278b220650) that lets moderators set up a spam trap and track removals for each server.
+- Wrote a [Go plugin](https://github.com/sangnekk/Kite/commit/d0d3d39ce3396852a1dd73f5194fea278b220650) that lets moderators set up a spam trap and track removals per server.
 
-### <picture><img src="./assets/shop.svg" width="20" align="absmiddle" alt="" /></picture> [VibeStore](https://vibestore.vn) · E-commerce
+### [![VibeStore — Digital commerce](./assets/project-shop.svg)](https://vibestore.vn)
 
-- Linked wallet payments to order fulfillment so buyers receive digital products automatically.
-- Added ticket transcripts so support staff can review past conversations.
+- Connected wallet payments to order fulfillment so buyers receive digital products automatically.
+- Added ticket transcripts so support teams can review past conversations.
 
 ## Technical skills
 
-<table>
-  <tr><th align="left">Languages</th><td>TypeScript, JavaScript, Go</td></tr>
-  <tr><th align="left">Frontend</th><td>React, Next.js, Tailwind CSS</td></tr>
-  <tr><th align="left">Backend</th><td>Node.js, PostgreSQL, Redis</td></tr>
-  <tr><th align="left">Platform</th><td>Docker, Linux, Nginx, Cloudflare, GitHub Actions</td></tr>
-</table>
+<picture><img src="./assets/skill-languages.svg" width="24" align="absmiddle" alt="" /></picture>&nbsp; **Languages** &nbsp;·&nbsp; TypeScript, JavaScript, Go
+
+<picture><img src="./assets/skill-frontend.svg" width="24" align="absmiddle" alt="" /></picture>&nbsp; **Frontend** &nbsp;·&nbsp; React, Next.js, Tailwind CSS
+
+<picture><img src="./assets/skill-backend.svg" width="24" align="absmiddle" alt="" /></picture>&nbsp; **Backend** &nbsp;·&nbsp; Node.js, PostgreSQL, Redis
+
+<picture><img src="./assets/skill-platform.svg" width="24" align="absmiddle" alt="" /></picture>&nbsp; **Platform** &nbsp;·&nbsp; Docker, Linux, Nginx, Cloudflare, GitHub Actions
